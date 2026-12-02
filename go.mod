@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/bugfixes/go-bugfixes v0.19.6
 	github.com/keloran/go-config/v2 v2.1.1
-	github.com/tracklines/backend v0.26.0
+	github.com/tracklines/backend v0.26.3
 )
 
 require (
@@ -23,8 +23,8 @@ require (
 	github.com/tetratelabs/wabin v0.0.0-20230304001439-f6f874872834 // indirect
 	github.com/tetratelabs/wazero v1.11.0 // indirect
 	go.opentelemetry.io/proto/otlp v1.9.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 )
