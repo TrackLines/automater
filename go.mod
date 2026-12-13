@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/bugfixes/go-bugfixes v0.19.6
 	github.com/keloran/go-config/v2 v2.1.1
-	github.com/tracklines/backend v0.26.3
+	github.com/tracklines/backend v0.26.4
 )
 
 require (
