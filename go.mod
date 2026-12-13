@@ -1,6 +1,6 @@
 module github.com/tracklines/automation
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/bugfixes/go-bugfixes v0.19.6
